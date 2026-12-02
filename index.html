@@ -1,0 +1,290 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SmartWeb Studios | Professional Websites</title>
+<meta name="description" content="SmartWeb Studios creates modern, professional websites for businesses.">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: Arial, sans-serif;
+  background: #080d19;
+  color: #fff;
+  line-height: 1.6;
+}
+header {
+  background: #0d172b;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+.logo { font-size: 21px; font-weight: bold; color: #60a5fa; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; }
+nav a { color: white; text-decoration: none; font-size: 14px; }
+nav a:hover { color: #60a5fa; }
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg,#101e39,#080d19);
+}
+.hero h1 { font-size: clamp(34px,7vw,60px); line-height: 1.15; }
+.hero h1 span { color: #60a5fa; }
+.hero p { max-width: 650px; margin: 22px auto; color: #cbd5e1; }
+.btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 13px 24px;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: bold;
+  margin: 7px;
+}
+.btn:hover { background: #1d4ed8; }
+section { padding: 70px 7%; }
+.section-title { text-align: center; margin-bottom: 35px; }
+.section-title h2 { font-size: 32px; }
+.section-title p { color: #94a3b8; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: #111d32;
+  border: 1px solid #243653;
+  border-radius: 12px;
+  padding: 25px;
+}
+.card h3 { color: #60a5fa; margin-bottom: 12px; }
+.card p, .card li { color: #cbd5e1; font-size: 14px; }
+.card ul { padding-left: 20px; margin-top: 12px; }
+.about { background: #0d172b; text-align: center; }
+.about p { max-width: 750px; margin: auto; color: #cbd5e1; }
+.price { font-size: 28px; font-weight: bold; margin: 15px 0; }
+.contact { background: #0d172b; }
+form { max-width: 550px; margin: auto; }
+input, textarea, select {
+  width: 100%;
+  padding: 14px;
+  margin: 9px 0;
+  border-radius: 6px;
+  border: 1px solid #334155;
+  background: #080d19;
+  color: white;
+  font: inherit;
+}
+textarea { min-height: 110px; resize: vertical; }
+form button {
+  width: 100%;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #050914;
+  color: #94a3b8;
+}
+.whatsapp {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  background: #16a34a;
+  color: white;
+  padding: 14px 18px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 10;
+}
+@media(max-width:600px) {
+  header { justify-content: center; }
+  nav { justify-content: center; }
+  .hero { padding: 75px 18px; }
+  section { padding: 55px 6%; }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SMARTWEB STUDIOS</div>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#designs">Designs</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <h1>We Build Your <span>Digital Future.</span></h1>
+  <p>Professional, modern and mobile-friendly websites that help businesses establish their online presence and reach more customers.</p>
+  <a class="btn" href="#contact">Get Your Website</a>
+  <a class="btn" href="#services">Explore Services</a>
+</section>
+
+<section id="services">
+  <div class="section-title">
+    <h2>Our Services</h2>
+    <p>Digital solutions to help your business grow.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Website Design</h3>
+      <p>Modern and professional websites designed around your business.</p>
+    </div>
+    <div class="card">
+      <h3>Website Redesign</h3>
+      <p>Give your existing website a fresh and professional appearance.</p>
+    </div>
+    <div class="card">
+      <h3>Mobile-Friendly Design</h3>
+      <p>Websites that adapt to smartphones, tablets and computers.</p>
+    </div>
+    <div class="card">
+      <h3>Business Enquiries</h3>
+      <p>Simple contact forms and WhatsApp links to help customers reach you.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="section-title">
+    <h2>About SmartWeb Studios</h2>
+  </div>
+  <p>SmartWeb Studios is a growing digital website design agency focused on helping businesses build a professional online presence. We believe every business deserves a website that presents its services clearly and makes it easier for customers to get in touch.</p>
+</section>
+
+<section id="designs">
+  <div class="section-title">
+    <h2>Our Website Designs</h2>
+    <p>Some of the business website styles we can create.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Plumbing Websites</h3>
+      <p>Websites for plumbing services, repairs and installations.</p>
+    </div>
+    <div class="card">
+      <h3>Restaurant Websites</h3>
+      <p>Present menus, services and restaurant contact details.</p>
+    </div>
+    <div class="card">
+      <h3>Salon Websites</h3>
+      <p>Showcase salon services, prices and booking enquiries.</p>
+    </div>
+  </div>
+</section>
+
+<section id="pricing">
+  <div class="section-title">
+    <h2>Our Packages</h2>
+    <p>Example starting prices. Final quotations depend on the project.</p>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <h3>Starter Package</h3>
+      <div class="price">R799+</div>
+      <ul>
+        <li>One-page website</li>
+        <li>Mobile-friendly layout</li>
+        <li>Business information</li>
+        <li>Contact button</li>
+      </ul>
+      <a class="btn" href="#contact">Enquire Now</a>
+    </div>
+    <div class="card">
+      <h3>Business Package</h3>
+      <div class="price">R1,499+</div>
+      <ul>
+        <li>Up to five pages</li>
+        <li>Professional design</li>
+        <li>Services section</li>
+        <li>WhatsApp contact</li>
+      </ul>
+      <a class="btn" href="#contact">Enquire Now</a>
+    </div>
+    <div class="card">
+      <h3>Premium Package</h3>
+      <div class="price">R2,499+</div>
+      <ul>
+        <li>Custom website design</li>
+        <li>Up to eight pages</li>
+        <li>Enquiry form</li>
+        <li>Advanced features quoted separately</li>
+      </ul>
+      <a class="btn" href="#contact">Enquire Now</a>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="section-title">
+    <h2>Let's Build Your Website</h2>
+    <p>Tell us about your business and what you need.</p>
+  </div>
+  <form id="contactForm">
+    <input id="name" type="text" placeholder="Your name" required>
+    <input id="business" type="text" placeholder="Business name" required>
+    <input id="email" type="email" placeholder="Your email address" required>
+    <select id="package" required>
+      <option value="">Choose a package</option>
+      <option>Starter Package</option>
+      <option>Business Package</option>
+      <option>Premium Package</option>
+      <option>Custom Website</option>
+    </select>
+    <textarea id="message" placeholder="Tell us about your website requirements" required></textarea>
+    <button class="btn" type="submit">Send Enquiry on WhatsApp</button>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p><strong>SMARTWEB STUDIOS</strong></p>
+  <p>We Build Your Digital Future.</p>
+  <p>© 2026 SmartWeb Studios. All rights reserved.</p>
+</footer>
+
+<a class="whatsapp" id="whatsappLink" href="#contact">WhatsApp Us</a>
+
+<script>
+const whatsappNumber = "27YOURNUMBER";
+
+document.getElementById("whatsappLink").addEventListener("click", function(e) {
+  e.preventDefault();
+  if (whatsappNumber.includes("YOURNUMBER")) {
+    alert("WhatsApp contact details will be added before launch.");
+    return;
+  }
+  window.open("https://wa.me/" + whatsappNumber, "_blank");
+});
+
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  if (whatsappNumber.includes("YOURNUMBER")) {
+    alert("The business WhatsApp number needs to be added before enquiries can be sent.");
+    return;
+  }
+  const message = "Website enquiry for SmartWeb Studios\n" +
+    "Name: " + document.getElementById("name").value + "\n" +
+    "Business: " + document.getElementById("business").value + "\n" +
+    "Email: " + document.getElementById("email").value + "\n" +
+    "Package: " + document.getElementById("package").value + "\n" +
+    "Requirements: " + document.getElementById("message").value;
+  window.open("https://wa.me/" + whatsappNumber + "?text=" + encodeURIComponent(message), "_blank");
+});
+</script>
+</body>
+</html>
